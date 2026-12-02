@@ -33,7 +33,7 @@ class AdventCode:
         counts = sorted(counts.items(), key=lambda item: item[1])
         count = 0
         product = 1
-        for (x, y) in counts:
+        for (x, _) in counts:
             if count == 3:
                 break
             count += 1
