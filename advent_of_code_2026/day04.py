@@ -9,7 +9,7 @@ class AdventCode:
 
     # edge cases - just question mark (1), no permutation satisfies to just the length barcode, and short patterns
     @staticmethod
-    def part1(inn: str):
+    def part1(inn: str):  # 2-3 hours way too long lots offuckups missed some edge cases
         codes = inn.split()
         codes = [x.strip() for x in codes]
         total_min = 0
@@ -66,7 +66,7 @@ class AdventCode:
         return total_min
 
     @staticmethod
-    def part2(inn: str):
+    def part2(inn: str):  # 42 minutes much cleaner using indices
         codes = [x.strip() for x in inn.split()]
         mcode = ''
         for code in codes:
